@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Save Highlights",
+  "version": "1.0",
+  "description": "Save selected text from any page to a notes list",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://openrouter.ai/*"],
+  "action": { "default_popup": "popup.html" }
+}
